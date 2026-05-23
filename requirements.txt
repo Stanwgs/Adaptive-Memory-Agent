@@ -1,0 +1,10 @@
+# Core LLM provider
+dashscope>=1.15.0
+
+# Local environment variables
+python-dotenv>=1.0.0
+
+# FadeMem vector memory
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+sentence-transformers>=2.2.2

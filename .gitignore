@@ -1,0 +1,19 @@
+# === 数据与日志 (Data & Logs) ===
+# 忽略所有自动生成的对话数据、画像和向量索引
+data/
+
+# === Python 环境 (Python Environment) ===
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# === 操作系统与 IDE (OS & IDE) ===
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.log
